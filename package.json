@@ -1,0 +1,26 @@
+{
+  "name": "pr32_websocket_link",
+  "version": "1.0.0",
+  "description": "Exemple de càrrega d'XML a MongoDB",
+  "main": "pr32_websocket_server.js",
+  "scripts": {
+    "server": "node pr32_websocket_link/websocket_server.js",
+    "client": "node pr32_websocket_link/websocket_client.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mongodb",
+    "xml",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "exemple-mongodb": "file:",
+    "mongodb": "^5.1.0",
+    "winston": "^3.19.0",
+    "ws": "^8.20.0",
+    "xml2js": "^0.5.0"
+  }
+}

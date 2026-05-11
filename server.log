@@ -1,0 +1,56 @@
+{"level":"info","message":"Connectat a MongoDB","timestamp":"2026-05-11T03:33:24.220Z"}
+{"level":"info","message":"Servidor WebSocket escoltant al port 8080","timestamp":"2026-05-11T03:33:24.225Z"}
+{"level":"info","message":"Nou client connectat","timestamp":"2026-05-11T03:33:55.932Z"}
+{"level":"info","message":"Partida iniciada: session_1778470438576","timestamp":"2026-05-11T03:33:58.576Z"}
+{"level":"info","message":"Connectat a MongoDB","timestamp":"2026-05-11T03:37:46.683Z"}
+{"level":"info","message":"Servidor WebSocket escoltant al port 8080","timestamp":"2026-05-11T03:37:46.687Z"}
+{"level":"info","message":"Nou client connectat","timestamp":"2026-05-11T03:37:55.882Z"}
+{"level":"info","message":"Partida iniciada: session_1778470676442","timestamp":"2026-05-11T03:37:56.442Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=0","timestamp":"2026-05-11T03:37:56.477Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=1","timestamp":"2026-05-11T03:37:56.828Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=0","timestamp":"2026-05-11T03:37:57.108Z"}
+{"level":"info","message":"Moviment guardat: x=0, y=0","timestamp":"2026-05-11T03:37:57.290Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=0","timestamp":"2026-05-11T03:37:57.874Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=1","timestamp":"2026-05-11T03:37:58.023Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=0","timestamp":"2026-05-11T03:37:58.273Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=-1","timestamp":"2026-05-11T03:37:58.461Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=-2","timestamp":"2026-05-11T03:37:58.609Z"}
+{"level":"info","message":"Moviment guardat: x=0, y=-2","timestamp":"2026-05-11T03:37:58.741Z"}
+{"level":"info","message":"Moviment guardat: x=1, y=-2","timestamp":"2026-05-11T03:37:58.907Z"}
+{"level":"info","message":"Moviment guardat: x=0, y=-2","timestamp":"2026-05-11T03:37:59.056Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=-2","timestamp":"2026-05-11T03:37:59.207Z"}
+{"level":"info","message":"Moviment guardat: x=-2, y=-2","timestamp":"2026-05-11T03:37:59.370Z"}
+{"level":"info","message":"Partida finalitzada. Distància total en línia recta: 2.24 unitats.","timestamp":"2026-05-11T03:38:09.370Z"}
+{"level":"info","message":"Nou client connectat","timestamp":"2026-05-11T04:38:44.086Z"}
+{"level":"info","message":"Partida iniciada: session_1778474324704","timestamp":"2026-05-11T04:38:44.704Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=0","timestamp":"2026-05-11T04:38:44.709Z"}
+{"level":"info","message":"Moviment guardat: x=-2, y=0","timestamp":"2026-05-11T04:38:45.307Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=0","timestamp":"2026-05-11T04:38:45.686Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=1","timestamp":"2026-05-11T04:38:46.011Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=2","timestamp":"2026-05-11T04:38:46.299Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=1","timestamp":"2026-05-11T04:38:46.550Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=0","timestamp":"2026-05-11T04:38:46.763Z"}
+{"level":"info","message":"Moviment guardat: x=-3, y=-1","timestamp":"2026-05-11T04:38:46.967Z"}
+{"level":"info","message":"Moviment guardat: x=-2, y=-1","timestamp":"2026-05-11T04:38:47.072Z"}
+{"level":"info","message":"Moviment guardat: x=-1, y=-1","timestamp":"2026-05-11T04:38:47.256Z"}
+{"level":"info","message":"Moviment guardat: x=0, y=-1","timestamp":"2026-05-11T04:38:47.623Z"}
+{"level":"info","message":"Moviment guardat: x=1, y=-1","timestamp":"2026-05-11T04:38:47.784Z"}
+{"level":"info","message":"Moviment guardat: x=2, y=-1","timestamp":"2026-05-11T04:38:47.961Z"}
+{"level":"info","message":"Moviment guardat: x=3, y=-1","timestamp":"2026-05-11T04:38:48.119Z"}
+{"level":"info","message":"Moviment guardat: x=4, y=-1","timestamp":"2026-05-11T04:38:48.276Z"}
+{"level":"info","message":"Moviment guardat: x=5, y=-1","timestamp":"2026-05-11T04:38:48.438Z"}
+{"level":"info","message":"Moviment guardat: x=6, y=-1","timestamp":"2026-05-11T04:38:48.598Z"}
+{"level":"info","message":"Moviment guardat: x=7, y=-1","timestamp":"2026-05-11T04:38:48.765Z"}
+{"level":"info","message":"Moviment guardat: x=8, y=-1","timestamp":"2026-05-11T04:38:48.935Z"}
+{"level":"info","message":"Moviment guardat: x=9, y=-1","timestamp":"2026-05-11T04:38:49.099Z"}
+{"level":"info","message":"Moviment guardat: x=10, y=-1","timestamp":"2026-05-11T04:38:49.269Z"}
+{"level":"info","message":"Moviment guardat: x=11, y=-1","timestamp":"2026-05-11T04:38:49.452Z"}
+{"level":"info","message":"Moviment guardat: x=12, y=-1","timestamp":"2026-05-11T04:38:49.611Z"}
+{"level":"info","message":"Moviment guardat: x=13, y=-1","timestamp":"2026-05-11T04:38:49.774Z"}
+{"level":"info","message":"Moviment guardat: x=14, y=-1","timestamp":"2026-05-11T04:38:49.936Z"}
+{"level":"info","message":"Moviment guardat: x=15, y=-1","timestamp":"2026-05-11T04:38:50.105Z"}
+{"level":"info","message":"Moviment guardat: x=16, y=-1","timestamp":"2026-05-11T04:38:50.271Z"}
+{"level":"info","message":"Moviment guardat: x=17, y=-1","timestamp":"2026-05-11T04:38:50.469Z"}
+{"level":"info","message":"Moviment guardat: x=18, y=-1","timestamp":"2026-05-11T04:38:50.607Z"}
+{"level":"info","message":"Moviment guardat: x=19, y=-1","timestamp":"2026-05-11T04:38:50.758Z"}
+{"level":"info","message":"Partida finalitzada. Distància total en línia recta: 20.02 unitats.","timestamp":"2026-05-11T04:39:00.763Z"}
